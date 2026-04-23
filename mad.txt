@@ -1,9 +1,19 @@
-I have a pet ______ (noun) named Charles.
+I have a pet monkey (noun) named Charles.
 
-He is very ______ (adjective).
+He is very unstable (adjective).
 
 I feed him organic, locally sourced ______ (noun).
 
 He is only about the size of my ______ (noun).
 
 I named him after my favorite ______ (noun).
+
+--- new extra teammates lines ---  
+
+My neighbors say he has a very funny (adjective) personality.
+
+Sometimes he sleeps inside an old __cave__ (noun).
+
+His favorite thing in the world is chasing tiny monkeys (plural noun).
+
+Every morning, he makes the strangest trumpet (noun) sound.
