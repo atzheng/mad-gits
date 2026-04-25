@@ -1,9 +1,15 @@
-I have a pet ______ (noun) named Charles.
+I have a pet cat (noun) named Charles.
 
-He is very ______ (adjective).
+He is very wierd (adjective).
 
-I feed him organic, locally sourced ______ (noun).
+<<<<<<< HEAD
+I feed him organic, locally sourced __produce____ (noun).
+=======
+I feed him organic, locally sourced chicken (noun).
+>>>>>>> f366d680efc81195f89ebdbb2f614b77ce06935e
 
-He is only about the size of my ______ (noun).
+He is only about the size of my ___ ___ (noun).
 
-I named him after my favorite ______ (noun).
+I named him after my favorite fruits (noun).
+
+I added this line hahaha
